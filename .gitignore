@@ -1,0 +1,28 @@
+# Raw and processed data (2.4 GB of rasters; data/README.md explains how to regenerate it)
+data/raw/
+data/processed/
+
+# Old versions kept locally
+notebooks/anteriores notebooks/
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment and editor
+.env
+.venv/
+.vscode/
+
+# QGIS auxiliary files
+*.qgz~
+*.aux.xml
+
+# OS and cloud-sync files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.gdoc
+*.gsheet

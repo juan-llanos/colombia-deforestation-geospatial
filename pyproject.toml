@@ -1,0 +1,9 @@
+[project]
+name = "colombia-deforestation-geospatial"
+version = "1.0.0"
+description = "Deforestation after the peace agreement in Colombia: raster processing, spatial statistics and difference-in-differences"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

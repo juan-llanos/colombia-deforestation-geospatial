@@ -1,0 +1,6 @@
+# Minimal dependencies for the unit tests (GitHub Actions runs on Linux,
+# while requirements.txt is the full Windows environment used for the notebooks)
+numpy
+pandas<3
+pyproj
+pytest
